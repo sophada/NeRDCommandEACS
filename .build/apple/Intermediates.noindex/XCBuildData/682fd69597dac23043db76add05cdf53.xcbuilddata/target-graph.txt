@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'nrd-eacs_455FC370EF120215_PackageProduct' in project 'NeRDCommandEACS'
+Target 'nrd-eacs_455FC370EF120215_PackageProduct' in project 'NeRDCommandEACS' (no dependencies)

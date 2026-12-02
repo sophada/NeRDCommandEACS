@@ -1,0 +1,89 @@
+{
+  "": {
+    "swift-dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/primary.swiftdeps"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/BLE.swift": {
+    "dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/BLE.d",
+    "object": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/BLE.swift.o",
+    "swiftmodule": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/BLE~partial.swiftmodule",
+    "swift-dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/BLE.swiftdeps",
+    "diagnostics": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/BLE.dia"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/BigUInt.swift": {
+    "dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/BigUInt.d",
+    "object": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/BigUInt.swift.o",
+    "swiftmodule": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/BigUInt~partial.swiftmodule",
+    "swift-dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/BigUInt.swiftdeps",
+    "diagnostics": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/BigUInt.dia"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/Crypto.swift": {
+    "dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Crypto.d",
+    "object": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Crypto.swift.o",
+    "swiftmodule": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Crypto~partial.swiftmodule",
+    "swift-dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Crypto.swiftdeps",
+    "diagnostics": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Crypto.dia"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/Frame.swift": {
+    "dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Frame.d",
+    "object": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Frame.swift.o",
+    "swiftmodule": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Frame~partial.swiftmodule",
+    "swift-dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Frame.swiftdeps",
+    "diagnostics": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Frame.dia"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/Hex.swift": {
+    "dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Hex.d",
+    "object": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Hex.swift.o",
+    "swiftmodule": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Hex~partial.swiftmodule",
+    "swift-dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Hex.swiftdeps",
+    "diagnostics": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Hex.dia"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/OPACK.swift": {
+    "dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/OPACK.d",
+    "object": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/OPACK.swift.o",
+    "swiftmodule": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/OPACK~partial.swiftmodule",
+    "swift-dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/OPACK.swiftdeps",
+    "diagnostics": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/OPACK.dia"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/SRP.swift": {
+    "dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/SRP.d",
+    "object": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/SRP.swift.o",
+    "swiftmodule": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/SRP~partial.swiftmodule",
+    "swift-dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/SRP.swiftdeps",
+    "diagnostics": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/SRP.dia"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/SRPDebug.swift": {
+    "dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/SRPDebug.d",
+    "object": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/SRPDebug.swift.o",
+    "swiftmodule": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/SRPDebug~partial.swiftmodule",
+    "swift-dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/SRPDebug.swiftdeps",
+    "diagnostics": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/SRPDebug.dia"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/Session.swift": {
+    "dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Session.d",
+    "object": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Session.swift.o",
+    "swiftmodule": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Session~partial.swiftmodule",
+    "swift-dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Session.swiftdeps",
+    "diagnostics": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/Session.dia"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/TLV8.swift": {
+    "dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/TLV8.d",
+    "object": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/TLV8.swift.o",
+    "swiftmodule": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/TLV8~partial.swiftmodule",
+    "swift-dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/TLV8.swiftdeps",
+    "diagnostics": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/TLV8.dia"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/TermUI.swift": {
+    "dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/TermUI.d",
+    "object": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/TermUI.swift.o",
+    "swiftmodule": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/TermUI~partial.swiftmodule",
+    "swift-dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/TermUI.swiftdeps",
+    "diagnostics": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/TermUI.dia"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/main.swift": {
+    "dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/main.d",
+    "object": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/main.swift.o",
+    "swiftmodule": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/main.swiftdeps",
+    "diagnostics": "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/arm64-apple-macosx/debug/NeRDCommandEACS.build/main.dia"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "" : {
+    "const-values" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/nrd-eacs-primary.swiftconstvalues",
+    "dependencies" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/nrd-eacs-primary.d",
+    "diagnostics" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/nrd-eacs-primary.dia",
+    "emit-module-dependencies" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/nrd-eacs-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/nrd-eacs-primary-emit-module.dia",
+    "pch" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/nrd-eacs-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/nrd-eacs-primary.swiftdeps"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/BLE.swift" : {
+    "index-unit-output-path" : "/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/BLE.o",
+    "llvm-bc" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/BLE.bc",
+    "object" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/BLE.o"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/BigUInt.swift" : {
+    "index-unit-output-path" : "/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/BigUInt.o",
+    "llvm-bc" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/BigUInt.bc",
+    "object" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/BigUInt.o"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/Crypto.swift" : {
+    "index-unit-output-path" : "/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/Crypto.o",
+    "llvm-bc" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/Crypto.bc",
+    "object" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/Crypto.o"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/Frame.swift" : {
+    "index-unit-output-path" : "/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/Frame.o",
+    "llvm-bc" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/Frame.bc",
+    "object" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/Frame.o"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/Hex.swift" : {
+    "index-unit-output-path" : "/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/Hex.o",
+    "llvm-bc" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/Hex.bc",
+    "object" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/Hex.o"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/OPACK.swift" : {
+    "index-unit-output-path" : "/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/OPACK.o",
+    "llvm-bc" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/OPACK.bc",
+    "object" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/OPACK.o"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/SRP.swift" : {
+    "index-unit-output-path" : "/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/SRP.o",
+    "llvm-bc" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/SRP.bc",
+    "object" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/SRP.o"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/SRPDebug.swift" : {
+    "index-unit-output-path" : "/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/SRPDebug.o",
+    "llvm-bc" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/SRPDebug.bc",
+    "object" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/SRPDebug.o"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/Session.swift" : {
+    "index-unit-output-path" : "/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/Session.o",
+    "llvm-bc" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/Session.bc",
+    "object" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/Session.o"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/TLV8.swift" : {
+    "index-unit-output-path" : "/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/TLV8.o",
+    "llvm-bc" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/TLV8.bc",
+    "object" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/TLV8.o"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/TermUI.swift" : {
+    "index-unit-output-path" : "/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/TermUI.o",
+    "llvm-bc" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/TermUI.bc",
+    "object" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/TermUI.o"
+  },
+  "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/Sources/NeRDCommandEACS/main.swift" : {
+    "index-unit-output-path" : "/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/main.o",
+    "llvm-bc" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/main.bc",
+    "object" : "/Users/sophada/Desktop/Mobile APK app/NeRDCommandEACS/.build/apple/Intermediates.noindex/NeRDCommandEACS.build/Release/nrd-eacs.build/Objects-normal/arm64/main.o"
+  }
+}

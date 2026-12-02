@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>com.sophada.nrd-eacs</string>
+    <key>CFBundleName</key>
+    <string>NeRD Command - EACS</string>
+    <key>CFBundleDisplayName</key>
+    <string>NeRD Command - EACS</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>NeRD Command - EACS needs Bluetooth to pair with the target device over L2CAP.</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>Copyright (c) San Sophada (S2). All rights reserved.</string>
+</dict>
+</plist>
